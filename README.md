@@ -10,6 +10,7 @@ To try it, open <https://rummy10.firer.at> in Altspace or Banter.
 
 - Hands and turns handled for you
 - Host migration and disconnect handling
+- An (i) button on the panel: who made the game, a link to its guide page, and a Donate button
 
 ## Add it to an Altspace world (snippet)
 
